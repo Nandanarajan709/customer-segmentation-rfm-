@@ -65,6 +65,7 @@ Python, Pandas, NumPy, Matplotlib, Seaborn, scikit-learn, PyCharm
 | `rfm.py` | Builds the RFM table |
 | `eda.py` | Exploration charts and log transformation |
 | `kmeans.py` | Scaling, choosing K and running K-Means |
+| `name_segments.py` | Names the clusters and calculates revenue share |
 | `segments.py` | Segment charts |
 | `recommendations.md` | Business recommendations for each segment |
 | `images/` | All charts |
